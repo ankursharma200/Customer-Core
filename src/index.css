@@ -1,0 +1,206 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.AppContainer {
+  width: 90%;
+  max-width: 1400px;
+  margin: 20px auto;
+}
+
+.MainTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.Container {
+  width: 100%;
+  margin: 0;   
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden; 
+  background: #fff;
+}
+
+.ListHeader {
+  padding: 16px 16px 10px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.ListHeader h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ListCount {
+  font-size: 14px;
+  font-weight: 500;
+  background: #f0f0f0; 
+  color: #555;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+
+.Controls {
+  padding: 10px 16px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.SearchInput {
+  flex-grow: 1; 
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.FilterArea {
+  position: relative; 
+}
+
+.FilterButton {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.FilterButton:hover {
+  background: #f9f9f9;
+}
+
+.FilterDropdown {
+  position: absolute;
+  top: 100%;
+  right: 0; 
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 20;
+  padding: 8px 0;
+  margin-top: 5px;
+  width: 180px;
+}
+
+.FilterDropdown > div {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+
+.Header, .Row {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  box-sizing: border-box; 
+}
+
+.Header {
+  font-weight: bold;
+  color: #555;
+  background: #f9f9f9;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.Header .Cell {
+  cursor: pointer;
+  user-select: none; 
+}
+
+.Header .Cell:hover {
+  background: #f0f0f0;
+}
+
+.Row:hover {
+  background-color: #fafafa;
+}
+
+.Cell {
+  flex: 1; 
+  padding: 12px 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border-right: 1px solid #eee;
+  display: flex;
+  align-items: center; 
+}
+
+.Cell:last-child {
+  border-right: none;
+}
+
+.Cell--checkbox {
+  flex: 0 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.RowCheckbox, .HeaderCheckbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.Cell--customer-name {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+}
+
+.ProfileIcon {
+  width: 20px;
+  height: 20px;
+  color: #777; 
+  flex-shrink: 0; 
+}
+
+.Cell--customer-name span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.Header .Cell:nth-child(1), .Row .Cell:nth-child(1) { 
+  flex: 0 0 50px; 
+  justify-content: center; 
+} 
+
+.Header .Cell:nth-child(2), .Row .Cell:nth-child(2) { flex: 2.2; } 
+.Header .Cell:nth-child(3), .Row .Cell:nth-child(3) { flex: 0.5; } 
+.Header .Cell:nth-child(4), .Row .Cell:nth-child(4) { flex: 2; } 
+.Header .Cell:nth-child(5), .Row .Cell:nth-child(5) { flex: 1.2; } 
+.Header .Cell:nth-child(6), .Row .Cell:nth-child(6) { flex: 1; }   
+.Header .Cell:nth-child(7), .Row .Cell:nth-child(7) { flex: 1; }   
+
+
+
+.ListContainer {
+  width: 100%;
+  height: 600px; 
+  overflow: auto; 
+}
